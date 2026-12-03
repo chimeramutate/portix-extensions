@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "extensions": [
+    {
+      "id": "harbor-theme",
+      "name": "Harbor",
+      "version": "0.1.0",
+      "description": "A deep-blue terminal theme, as a sample extension with no code.",
+      "authors": [
+        "Portix example"
+      ],
+      "repository": "https://example.com/harbor-theme",
+      "download": "https://github.com/chimeramutate/portix-extension/releases/download/harbor-theme-v0.1.0/harbor-theme-0.1.0.tar.gz",
+      "sha256": "4e2ea5f4afb78c3649f11e840514c3b160aa8af3894ad7ebaabd268a2f348a2a",
+      "size": 415
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "version": "0.1.0",
+      "description": "Pods and their logs from the clusters in your kubeconfig, through your own kubectl. Read-only: it may only run kubectl commands that read.",
+      "authors": [
+        "Portix"
+      ],
+      "repository": "https://github.com/chimeramutate/portix-kubernetes",
+      "download": "https://github.com/chimeramutate/portix-kubernetes/releases/download/v0.1.0/kubernetes-0.1.0.tar.gz",
+      "sha256": "0b6a2a94dc74fcc602db5e3781988cca63514112f3c20760b978181fdb41fa2e",
+      "size": 55380
+    }
+  ]
+}
