@@ -20,15 +20,15 @@
     {
       "id": "kubernetes",
       "name": "Kubernetes",
-      "version": "0.1.3",
-      "description": "Pods and their logs from your clusters: your kubeconfig, kubeconfig files, the SSH servers you allow in their Portix profile, or a Rancher login. Read-only on your clusters: it runs only kubectl commands that read, plus the Rancher login.",
+      "version": "0.1.4",
+      "description": "Browse your clusters: nodes, workloads, network, config, storage, events, and pod logs. From your kubeconfig, kubeconfig files, the SSH servers you allow in their Portix profile, or a Rancher login. Read-only on your clusters: it runs only kubectl commands that read, plus the Rancher login.",
       "authors": [
         "Portix"
       ],
       "repository": "https://github.com/chimeramutate/portix-kubernetes",
-      "download": "https://github.com/chimeramutate/portix-kubernetes/releases/download/v0.1.3/kubernetes-0.1.3.tar.gz",
-      "sha256": "5926c9b275e41a9d36029861b635d9062e504beaa8249d375408f63de55ed96f",
-      "size": 97641,
+      "download": "https://github.com/chimeramutate/portix-kubernetes/releases/download/v0.1.4/kubernetes-0.1.4.tar.gz",
+      "sha256": "525e1eee19a6640b43aad875f5b7e1a823abb583b3d006146900e8b0899b9b1d",
+      "size": 118255,
       "provides": [
         "Views",
         "Runs programs"
