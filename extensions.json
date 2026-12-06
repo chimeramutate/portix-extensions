@@ -20,15 +20,15 @@
     {
       "id": "kubernetes",
       "name": "Kubernetes",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "description": "Browse your clusters: nodes, workloads, network, config, storage, events, and pod logs. From your kubeconfig, kubeconfig files, the SSH servers you allow in their Portix profile, or a Rancher login. It reads your clusters, and changes only what you confirm: redeploying a deployment or statefulset, or changing its number of pods.",
       "authors": [
         "Portix"
       ],
       "repository": "https://github.com/chimeramutate/portix-kubernetes",
-      "download": "https://github.com/chimeramutate/portix-kubernetes/releases/download/v0.1.7/kubernetes-0.1.7.tar.gz",
-      "sha256": "ef521b26d67a8570f74236b34a15fc60b6afcef0652e1048c0d558ef27aaf220",
-      "size": 181255,
+      "download": "https://github.com/chimeramutate/portix-kubernetes/releases/download/v0.1.8/kubernetes-0.1.8.tar.gz",
+      "sha256": "b58fa51891d0ad53a6fa4b9d887e8ecc131bdce961e1a4a2288e79fafd778b82",
+      "size": 182852,
       "provides": [
         "Views",
         "Runs programs"
