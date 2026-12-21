@@ -38,20 +38,20 @@
     {
       "id": "api-client",
       "name": "Portix API Client",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Send HTTP and GraphQL requests and read the answers: status, time, headers and body, with images and pages previewed. Open WebSockets and server-sent event streams. Keep requests in collections with {{variables}}, run a collection's requests in turn with the Runner, and import from Postman, Insomnia, Bruno and OpenAPI.",
       "authors": [
         "Portix"
       ],
       "repository": "https://github.com/chimeramutate/portix-api-client",
-      "download": "https://github.com/chimeramutate/portix-api-client/releases/download/v0.1.5/api-client-0.1.5.tar.gz",
-      "sha256": "3c8cad6ffacec39c2b91786f94325b77462431ef76250c4a7710ff986b4d8a04",
-      "size": 1881316,
+      "download": "https://github.com/chimeramutate/portix-api-client/releases/download/v0.1.6/api-client-0.1.6.tar.gz",
+      "sha256": "4a0746212dc63ead98093766df27de485c43118f2b39f41158ee41772ac0fa89",
+      "size": 1881292,
       "provides": [
         "Views",
         "Network"
       ],
-      "min_portix": "0.1.16"
+      "min_portix": "0.1.19"
     }
   ]
 }
