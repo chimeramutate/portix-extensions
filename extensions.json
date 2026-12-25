@@ -2,6 +2,24 @@
   "schema_version": 1,
   "extensions": [
     {
+      "id": "fennec-api-client",
+      "name": "Fennec API",
+      "version": "0.1.0",
+      "description": "Send HTTP and GraphQL requests and read the answers: status, time, headers and body, with images and pages previewed. Open WebSockets, server-sent event streams and Socket.IO, call gRPC methods, and publish and subscribe over MQTT, RabbitMQ and Kafka. Keep requests in collections with {{variables}}, run a collection's requests in turn with the Runner, and import from Postman, Insomnia, Bruno and OpenAPI.",
+      "authors": [
+        "Fennec"
+      ],
+      "repository": "https://github.com/chimeramutate/fennec-api",
+      "download": "https://github.com/chimeramutate/fennec-api/releases/download/v0.1.0/fennec-api-client-0.1.0.tar.gz",
+      "sha256": "5b8a0c0ccbb3296fe7ee677af2e62acf275295faab278d5a1eaaa05a315a1768",
+      "size": 1962831,
+      "provides": [
+        "Views",
+        "Network"
+      ],
+      "min_portix": "0.1.29"
+    },
+    {
       "id": "harbor-theme",
       "name": "Harbor",
       "version": "0.1.0",
@@ -34,24 +52,6 @@
         "Runs programs"
       ],
       "min_portix": "0.1.26"
-    },
-    {
-      "id": "api-client",
-      "name": "Portix API Client",
-      "version": "0.1.14",
-      "description": "Send HTTP and GraphQL requests and read the answers: status, time, headers and body, with images and pages previewed. Open WebSockets, server-sent event streams and Socket.IO, call gRPC methods, and publish and subscribe over MQTT, RabbitMQ and Kafka. Keep requests in collections with {{variables}}, run a collection's requests in turn with the Runner, and import from Postman, Insomnia, Bruno and OpenAPI.",
-      "authors": [
-        "Portix"
-      ],
-      "repository": "https://github.com/chimeramutate/portix-api-client",
-      "download": "https://github.com/chimeramutate/portix-api-client/releases/download/v0.1.14/api-client-0.1.14.tar.gz",
-      "sha256": "36119142ec75567fa1103f90628bde145fa674ba7c4d727f89c6ed67d6d61023",
-      "size": 1959844,
-      "provides": [
-        "Views",
-        "Network"
-      ],
-      "min_portix": "0.1.29"
     }
   ]
 }
