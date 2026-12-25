@@ -4,15 +4,15 @@
     {
       "id": "fennec-api-client",
       "name": "Fennec API",
-      "version": "0.1.14",
+      "version": "0.1.0",
       "description": "Send HTTP and GraphQL requests and read the answers: status, time, headers and body, with images and pages previewed. Open WebSockets, server-sent event streams and Socket.IO, call gRPC methods, and publish and subscribe over MQTT, RabbitMQ and Kafka. Keep requests in collections with {{variables}}, run a collection's requests in turn with the Runner, and import from Postman, Insomnia, Bruno and OpenAPI.",
       "authors": [
         "Fennec"
       ],
       "repository": "https://github.com/chimeramutate/fennec-api",
-      "download": "https://github.com/chimeramutate/fennec-api/releases/download/v0.1.14/fennec-api-client-0.1.14.tar.gz",
-      "sha256": "e0d3ee24482162c5ee4f500fe951f6c05687848f395f33e5fdc3731b6cf07417",
-      "size": 1963489,
+      "download": "https://github.com/chimeramutate/fennec-api/releases/download/v0.1.0/fennec-api-client-0.1.0.tar.gz",
+      "sha256": "5b8a0c0ccbb3296fe7ee677af2e62acf275295faab278d5a1eaaa05a315a1768",
+      "size": 1962831,
       "provides": [
         "Views",
         "Network"
